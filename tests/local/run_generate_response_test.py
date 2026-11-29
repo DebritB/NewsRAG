@@ -12,7 +12,7 @@ chatbot_lambda.LANGCHAIN_AVAILABLE = False
 # Fake MongoDB Client + collection to avoid network dependence
 class FakeCollection:
 	def aggregate(self, pipeline):
-		return [{'title':'Stock rally', 'summary':'A big rally in the markets today driven by tech stocks','score':0.92,'source':'Example News','published_at':'2025-12-12','url':'https://example.com/article'}]
+		return [{'title':'Stock rally', 'summary':'A big rally in the markets today driven by tech stocks','score':0.92,'source':'Example News','published_date':'2025-12-12','url':'https://example.com/article'}]
 
 class FakeClient:
 	def __init__(self, uri):

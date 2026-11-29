@@ -32,7 +32,7 @@ def get_articles(_collection):
     
     # Fetch raw articles for the "News" view
     query = {}
-    sort_order = [("occurrence_count", -1), ("published_at", -1)]
+    sort_order = [("occurrence_count", -1), ("published_date", -1)]
     articles = list(_collection.find(query).sort(sort_order))
     
     # Group articles by category

@@ -207,7 +207,7 @@ def search_articles(collection, embedding, max_results=5, min_score=0.0):
                     "content": 1,
                     "summary": 1,
                     "source": 1,
-                    "published_at": 1,
+                    "published_date": 1,
                     "category": 1,
                     "score": {"$meta": "vectorSearchScore"},
                 }
@@ -237,7 +237,7 @@ def generate_response(query, articles, categories, per_category=False, per_categ
         return (
             f"Title: {a.get('title','N/A')}\n"
             f"Source: {a.get('source','N/A')}\n"
-            f"Published: {a.get('published_at','N/A')}\n"
+            f"Published: {a.get('published_date','N/A')}\n"
             f"Summary: {a.get('summary') or (a.get('content') or '')[:300]}\n"
         )
 
